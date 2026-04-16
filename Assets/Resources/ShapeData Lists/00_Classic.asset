@@ -1,0 +1,319 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f885d4fff74b11443afea8124ccd0994, type: 3}
+  m_Name: 00_Classic
+  m_EditorClassIdentifier: 
+  averageBlockSize: 2.8333333
+  deviation: 1.0671874
+  includedLists: []
+  shapeDatas:
+  - name: 00-00
+    id:
+      shapeID: 0
+      listID: 0
+    rows: 1
+    columns: 1
+    size: 0
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      m_values: 01
+    sprite: {fileID: 21300000, guid: 911396743e9b9e04b92341eee0f0962d, type: 3}
+  - name: 00-01
+    id:
+      shapeID: 1
+      listID: 0
+    rows: 1
+    columns: 2
+    size: 0
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 0, y: 1}
+      m_values: 0101
+    sprite: {fileID: 21300000, guid: abdf11e777b7b5441826d2cd5e53a4fe, type: 3}
+  - name: 00-02
+    id:
+      shapeID: 2
+      listID: 0
+    rows: 2
+    columns: 1
+    size: 0
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 1, y: 0}
+      m_values: 0101
+    sprite: {fileID: 21300000, guid: abdf11e777b7b5441826d2cd5e53a4fe, type: 3}
+  - name: 00-03
+    id:
+      shapeID: 3
+      listID: 0
+    rows: 2
+    columns: 2
+    size: 0
+    startOff: {x: 0, y: 1}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 0, y: 1}
+      - {x: 1, y: 0}
+      - {x: 1, y: 1}
+      m_values: 00010101
+    sprite: {fileID: 21300000, guid: fb973fc039389d740bdb4499157280e1, type: 3}
+  - name: 00-04
+    id:
+      shapeID: 4
+      listID: 0
+    rows: 2
+    columns: 2
+    size: 0
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 0, y: 1}
+      - {x: 1, y: 0}
+      - {x: 1, y: 1}
+      m_values: 01000101
+    sprite: {fileID: 21300000, guid: fb973fc039389d740bdb4499157280e1, type: 3}
+  - name: 00-05
+    id:
+      shapeID: 5
+      listID: 0
+    rows: 2
+    columns: 2
+    size: 0
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 0, y: 1}
+      - {x: 1, y: 0}
+      - {x: 1, y: 1}
+      m_values: 01010001
+    sprite: {fileID: 21300000, guid: fb973fc039389d740bdb4499157280e1, type: 3}
+  - name: 00-06
+    id:
+      shapeID: 6
+      listID: 0
+    rows: 2
+    columns: 2
+    size: 0
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 0, y: 1}
+      - {x: 1, y: 0}
+      - {x: 1, y: 1}
+      m_values: 01010100
+    sprite: {fileID: 21300000, guid: fb973fc039389d740bdb4499157280e1, type: 3}
+  - name: 00-07
+    id:
+      shapeID: 7
+      listID: 0
+    rows: 2
+    columns: 2
+    size: 0
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 0, y: 1}
+      - {x: 1, y: 0}
+      - {x: 1, y: 1}
+      m_values: 01010101
+    sprite: {fileID: 21300000, guid: 1b1480bc910375949908e83a5708977f, type: 3}
+  - name: 00-08
+    id:
+      shapeID: 8
+      listID: 0
+    rows: 1
+    columns: 3
+    size: 0
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 0, y: 1}
+      - {x: 0, y: 2}
+      m_values: 010101
+    sprite: {fileID: 21300000, guid: e6b7f6835a5ad7f448cec086ba3639ab, type: 3}
+  - name: 00-09
+    id:
+      shapeID: 9
+      listID: 0
+    rows: 3
+    columns: 1
+    size: 0
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 1, y: 0}
+      - {x: 2, y: 0}
+      m_values: 010101
+    sprite: {fileID: 21300000, guid: e6b7f6835a5ad7f448cec086ba3639ab, type: 3}
+  - name: 00-10
+    id:
+      shapeID: 10
+      listID: 0
+    rows: 1
+    columns: 4
+    size: 1
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 0, y: 1}
+      - {x: 0, y: 2}
+      - {x: 0, y: 3}
+      m_values: 01010101
+    sprite: {fileID: 21300000, guid: 486022bc5435abd4b807decb347cb87b, type: 3}
+  - name: 00-11
+    id:
+      shapeID: 11
+      listID: 0
+    rows: 4
+    columns: 1
+    size: 1
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 1, y: 0}
+      - {x: 2, y: 0}
+      - {x: 3, y: 0}
+      m_values: 01010101
+    sprite: {fileID: 21300000, guid: 486022bc5435abd4b807decb347cb87b, type: 3}
+  - name: 00-12
+    id:
+      shapeID: 12
+      listID: 0
+    rows: 1
+    columns: 5
+    size: 1
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 0, y: 1}
+      - {x: 0, y: 2}
+      - {x: 0, y: 3}
+      - {x: 0, y: 4}
+      m_values: 0101010101
+    sprite: {fileID: 21300000, guid: 4f50651fe9d85e74daef86e65080a303, type: 3}
+  - name: 00-13
+    id:
+      shapeID: 13
+      listID: 0
+    rows: 5
+    columns: 1
+    size: 1
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 1, y: 0}
+      - {x: 2, y: 0}
+      - {x: 3, y: 0}
+      - {x: 4, y: 0}
+      m_values: 0101010101
+    sprite: {fileID: 21300000, guid: 4f50651fe9d85e74daef86e65080a303, type: 3}
+  - name: 00-14
+    id:
+      shapeID: 14
+      listID: 0
+    rows: 3
+    columns: 3
+    size: 1
+    startOff: {x: 0, y: 2}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 0, y: 1}
+      - {x: 0, y: 2}
+      - {x: 1, y: 0}
+      - {x: 1, y: 1}
+      - {x: 1, y: 2}
+      - {x: 2, y: 0}
+      - {x: 2, y: 1}
+      - {x: 2, y: 2}
+      m_values: 000001000001010101
+    sprite: {fileID: 21300000, guid: 6a9beef417b92ed4b86913858f3c1831, type: 3}
+  - name: 00-15
+    id:
+      shapeID: 15
+      listID: 0
+    rows: 3
+    columns: 3
+    size: 1
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 0, y: 1}
+      - {x: 0, y: 2}
+      - {x: 1, y: 0}
+      - {x: 1, y: 1}
+      - {x: 1, y: 2}
+      - {x: 2, y: 0}
+      - {x: 2, y: 1}
+      - {x: 2, y: 2}
+      m_values: 010000010000010101
+    sprite: {fileID: 21300000, guid: 6a9beef417b92ed4b86913858f3c1831, type: 3}
+  - name: 00-16
+    id:
+      shapeID: 16
+      listID: 0
+    rows: 3
+    columns: 3
+    size: 1
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 0, y: 1}
+      - {x: 0, y: 2}
+      - {x: 1, y: 0}
+      - {x: 1, y: 1}
+      - {x: 1, y: 2}
+      - {x: 2, y: 0}
+      - {x: 2, y: 1}
+      - {x: 2, y: 2}
+      m_values: 010101000001000001
+    sprite: {fileID: 21300000, guid: 6a9beef417b92ed4b86913858f3c1831, type: 3}
+  - name: 00-17
+    id:
+      shapeID: 17
+      listID: 0
+    rows: 3
+    columns: 3
+    size: 1
+    startOff: {x: 0, y: 0}
+    board:
+      m_keys:
+      - {x: 0, y: 0}
+      - {x: 0, y: 1}
+      - {x: 0, y: 2}
+      - {x: 1, y: 0}
+      - {x: 1, y: 1}
+      - {x: 1, y: 2}
+      - {x: 2, y: 0}
+      - {x: 2, y: 1}
+      - {x: 2, y: 2}
+      m_values: 010101010000010000
+    sprite: {fileID: 21300000, guid: 6a9beef417b92ed4b86913858f3c1831, type: 3}

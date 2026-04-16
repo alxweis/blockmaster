@@ -1,0 +1,94 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags: []
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - PostProcessing
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Wallpaper
+    uniqueID: 3631249481
+    locked: 0
+  - name: GameBoardBase
+    uniqueID: 2653827859
+    locked: 0
+  - name: TileBackground
+    uniqueID: 4061246987
+    locked: 0
+  - name: TileHighlight
+    uniqueID: 980820585
+    locked: 0
+  - name: TileContent
+    uniqueID: 2992284137
+    locked: 0
+  - name: TileEffects
+    uniqueID: 1685972393
+    locked: 0
+  - name: ShapeBoard
+    uniqueID: 2866542837
+    locked: 0
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Canvas
+    uniqueID: 1446697115
+    locked: 0
+  - name: UIEffects
+    uniqueID: 1545285449
+    locked: 0
+  - name: FadeOut
+    uniqueID: 2185762383
+    locked: 0
+  - name: Pointer
+    uniqueID: 4154683987
+    locked: 0
+  - name: Window
+    uniqueID: 1159406755
+    locked: 0
+  - name: WindowEffects
+    uniqueID: 4292598533
+    locked: 0
+  - name: CollectEffects
+    uniqueID: 2827690233
+    locked: 0
+  m_RenderingLayers:
+  - Default
+  - Light Layer 1
+  - Light Layer 2
+  - Light Layer 3
+  - Light Layer 4
+  - Light Layer 5
+  - Light Layer 6
+  - Light Layer 7

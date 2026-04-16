@@ -1,0 +1,179 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 90b9d85ec07623e429ed3a43bfcca463, type: 3}
+  m_Name: Sound List
+  m_EditorClassIdentifier: 
+  sounds:
+  - name: select
+    clip: {fileID: 8300000, guid: ac05fed85165c79488bd037d454e02a6, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: place
+    clip: {fileID: 8300000, guid: bd94839a4806bfe4f90a3d4b11eb0e7b, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: fill
+    clip: {fileID: 8300000, guid: 5fc121d769175f34c985ad63fef82e93, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: match_1
+    clip: {fileID: 8300000, guid: 7333ac175f52fc6488bc1b800ce1ab65, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: match_2
+    clip: {fileID: 8300000, guid: 2bcf98c4b43c5414bb4fa1d58c5db0d0, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: match_3
+    clip: {fileID: 8300000, guid: ccf4933b6040cb145845fedee1ba7834, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: match_4
+    clip: {fileID: 8300000, guid: 4f1e4e2e5d552104996a61befc6b40a9, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: match_5
+    clip: {fileID: 8300000, guid: f7b705db7ecee504dae350bb3c685329, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: match_6
+    clip: {fileID: 8300000, guid: 4227c509ffda9334cbcf82ff44ac4119, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: revive
+    clip: {fileID: 8300000, guid: d7fe6a6cc4800024f88ab63fb886f793, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: loose
+    clip: {fileID: 8300000, guid: fd58d59ae2aad6541aff674438a9d18a, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: win
+    clip: {fileID: 8300000, guid: b56c963b256f5cb40a40dc6cafaada61, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: woodbox
+    clip: {fileID: 8300000, guid: 59d8d165bb90c354ea383f6ff88e05bc, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: bubble
+    clip: {fileID: 8300000, guid: 5955817de9f67e04fa6b37ba41aec4de, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: vase
+    clip: {fileID: 8300000, guid: cd5f5b7fba6f4a248a038fd5e867207b, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: balloon
+    clip: {fileID: 8300000, guid: ea30d184bc99aa243b20fc1a3c54e20c, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: apple
+    clip: {fileID: 8300000, guid: 03a3b44a75268cd40b16f615fd6666ec, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: collect
+    clip: {fileID: 8300000, guid: fd0ab648ea338ab4886ab87ca4a2aa01, type: 3}
+    volume: 0.5
+    pitch: 2.25
+  - name: jelly_spawn
+    clip: {fileID: 8300000, guid: 5f327d9c739485e4faf516773425bf2a, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: jelly
+    clip: {fileID: 8300000, guid: 5f327d9c739485e4faf516773425bf2a, type: 3}
+    volume: 0.7
+    pitch: 2
+  - name: hammer
+    clip: {fileID: 8300000, guid: a0f5af387ecca3d4cb5d37099cd7fa5d, type: 3}
+    volume: 1
+    pitch: 0.8
+  - name: flash
+    clip: {fileID: 8300000, guid: e3d3609101f116e4cb7d7eda55f9c107, type: 3}
+    volume: 0.2
+    pitch: 1
+  - name: rocket
+    clip: {fileID: 8300000, guid: 0a0931d5e58806c4f8335fd65a26b0e9, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: newshapes
+    clip: {fileID: 8300000, guid: cfc1cf5772d53ff4f87317f24c566601, type: 3}
+    volume: 0.3
+    pitch: 1
+  - name: explosion
+    clip: {fileID: 8300000, guid: 58bffdcf8bf7f2d46b0986ba0856e2b9, type: 3}
+    volume: 0.25
+    pitch: 1
+  - name: additem
+    clip: {fileID: 8300000, guid: db05346a88ab9624e8dfaf533316d542, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: cracker
+    clip: {fileID: 8300000, guid: 8c6b5960ec0483642bfa43c65bbf474e, type: 3}
+    volume: 0.25
+    pitch: 1
+  - name: bonbon
+    clip: {fileID: 8300000, guid: 4f1e4e2e5d552104996a61befc6b40a9, type: 3}
+    volume: 0.5
+    pitch: 1.5
+  - name: cookie
+    clip: {fileID: 8300000, guid: 3a7c3837eea917d4ea6d0168a714f046, type: 3}
+    volume: 0.5
+    pitch: 2
+  - name: bomb
+    clip: {fileID: 8300000, guid: 48b117d3c012ec2458f5393a4ab1c788, type: 3}
+    volume: 0.1
+    pitch: 2
+  - name: bombfuse
+    clip: {fileID: 8300000, guid: d2135863ae02ddd43996cd0868f77791, type: 3}
+    volume: 0.5
+    pitch: 0.8
+  - name: chestopen
+    clip: {fileID: 8300000, guid: 9f82143b40c42774ab3210903192ef8f, type: 3}
+    volume: 0.5
+    pitch: 1.8
+  - name: chestnextreward
+    clip: {fileID: 8300000, guid: 329d199d472b4be47a41c5f73aaf062e, type: 3}
+    volume: 0.5
+    pitch: 1.8
+  - name: glitter
+    clip: {fileID: 8300000, guid: 9edd320e18ae04f4a817033cf011f77f, type: 3}
+    volume: 0.5
+    pitch: 1.1
+  - name: impact
+    clip: {fileID: 8300000, guid: 793334002b611244ba386ce36c1d9483, type: 3}
+    volume: 0.5
+    pitch: 0.7
+  - name: collectreward
+    clip: {fileID: 8300000, guid: fd0ab648ea338ab4886ab87ca4a2aa01, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: luckywheelspin
+    clip: {fileID: 8300000, guid: 90c285214c4cd864b9b1233fdd0bccab, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: luckywheeltick
+    clip: {fileID: 8300000, guid: 93a1182488e31594db9d5823ceace3e1, type: 3}
+    volume: 0.5
+    pitch: 1
+  - name: luckywheelreward
+    clip: {fileID: 8300000, guid: 654fc4cdc175d074fbac351234652e19, type: 3}
+    volume: 0.15
+    pitch: 1
+  - name: fireworkimpact
+    clip: {fileID: 8300000, guid: ea30d184bc99aa243b20fc1a3c54e20c, type: 3}
+    volume: 0.5
+    pitch: 0.5
+  - name: fireworkpop
+    clip: {fileID: 8300000, guid: e930c1d1c6e9ff24b8d6e4f62c01e326, type: 3}
+    volume: 0.5
+    pitch: 1

@@ -1,0 +1,85 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: BlockAtlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 0
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 1024
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 2
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 1
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 6e7dd966490ec794f9d1ea1452a73128, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - fb973fc039389d740bdb4499157280e1: 21300000
+    - e6b7f6835a5ad7f448cec086ba3639ab: 21300000
+    - 911396743e9b9e04b92341eee0f0962d: 21300000
+    - 6a9beef417b92ed4b86913858f3c1831: 21300000
+    - a27d9aa5242d4a74190c1fe83aabcd62: 21300000
+    - abdf11e777b7b5441826d2cd5e53a4fe: 21300000
+    - 1b1480bc910375949908e83a5708977f: 21300000
+    - 486022bc5435abd4b807decb347cb87b: 21300000
+    - 4f50651fe9d85e74daef86e65080a303: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: fb973fc039389d740bdb4499157280e1, type: 3}
+  - {fileID: 21300000, guid: e6b7f6835a5ad7f448cec086ba3639ab, type: 3}
+  - {fileID: 21300000, guid: 911396743e9b9e04b92341eee0f0962d, type: 3}
+  - {fileID: 21300000, guid: 6a9beef417b92ed4b86913858f3c1831, type: 3}
+  - {fileID: 21300000, guid: a27d9aa5242d4a74190c1fe83aabcd62, type: 3}
+  - {fileID: 21300000, guid: abdf11e777b7b5441826d2cd5e53a4fe, type: 3}
+  - {fileID: 21300000, guid: 1b1480bc910375949908e83a5708977f, type: 3}
+  - {fileID: 21300000, guid: 486022bc5435abd4b807decb347cb87b, type: 3}
+  - {fileID: 21300000, guid: 4f50651fe9d85e74daef86e65080a303, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - 02
+  - 04
+  - 00
+  - 07
+  - 08
+  - 01
+  - 03
+  - 05
+  - 06
+  m_RenderDataMap: {}
+  m_Tag: BlockAtlas
+  m_IsVariant: 0

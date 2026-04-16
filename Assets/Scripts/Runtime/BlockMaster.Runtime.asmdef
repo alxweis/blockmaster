@@ -1,0 +1,25 @@
+{
+    "name": "BlockMaster.Runtime",
+    "rootNamespace": "",
+    "references": [
+        "Unity.TextMeshPro",
+        "DOTween.Runtime",
+        "UnityEngine.Purchasing",
+        "UnityEngine.Purchasing.Codeless",
+        "Coffee.SoftMaskForUGUI",
+        "Unity.Notifications.Android",
+        "BlockMaster.Tools",
+        "UIEffect",
+        "Google.Play.Review",
+        "Google.Play.Common"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

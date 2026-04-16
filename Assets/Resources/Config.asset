@@ -1,0 +1,45 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 228d647fff221de4f8d93d7ead78c082, type: 3}
+  m_Name: Config
+  m_EditorClassIdentifier: 
+  sizeMult: 0.85
+  wideScreenShapeboardYOffset: 0.2
+  tightScreenShapeboardYViewportPos: 0.2
+  maxShapeboardWidth: 5.5
+  rowOffsetToBoardBottom: 2
+  shapeToTileSizeMult: 1.1
+  shapeSizeMult: 1.1
+  lerpDuration: 0.1
+  breakingLineDuration: 0.03
+  specialMult: 350
+  normalMult: 100
+  star2SpecialPercentage: 0.5
+  star3SpecialPercentage: 0.8
+  maxHealth: 5
+  timeForOneHealth: 1800
+  scheduledPlayTime: 720
+  tileBackground: {fileID: 21300000, guid: 4f81e7ac831093b40a09cc5885e4aa15, type: 3}
+  blockColor: {r: 1, g: 0.8235294, b: 0.47058824, a: 1}
+  _00: {r: 0.14509805, g: 0.7490196, b: 0.93725497, a: 1}
+  _01: {r: 0.53333336, g: 0.93725497, b: 0.10588236, a: 1}
+  _02: {r: 0.9960785, g: 0.5176471, b: 0.8196079, a: 1}
+  _03: {r: 0.019607844, g: 0.8352942, b: 0.7490196, a: 1}
+  _04: {r: 0.9960785, g: 0.87843144, b: 0.054901965, a: 1}
+  _05: {r: 0.9960785, g: 0.6862745, b: 0.050980397, a: 1}
+  _06: {r: 0.73333335, g: 0.46274513, b: 0.7960785, a: 1}
+  _07: {r: 0.10196079, g: 0.8313726, b: 0.40000004, a: 1}
+  _08: {r: 0.9960785, g: 0.32156864, b: 0.3254902, a: 1}
+  highlightButtonColor: {r: 0.8509804, g: 0.6666667, b: 0.32156864, a: 1}
+  normalBoosterButtonColor: {r: 0.33333334, g: 0.5686275, b: 0.8117647, a: 1}
+  selectedBoosterButtonColor: {r: 0.33333334, g: 0.78248715, b: 0.8117647, a: 1}
+  defaultThemeColor: {r: 0.4509804, g: 0.32941177, b: 0.29803923, a: 1}

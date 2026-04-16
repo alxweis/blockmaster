@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e92ad45bc3c106548ac9ab52fe7f23f2, type: 3}
+  m_Name: Window List
+  m_EditorClassIdentifier: 
+  windows:
+  - name: Info
+    prefab: {fileID: 8534855354518250906, guid: cbd0e2c1c9fa9074e9d7a5d8c9e4eee9, type: 3}
+    exlusiveScene: 0
+  - name: Pause
+    prefab: {fileID: 527353167127486346, guid: a8c932102c3f2144c88abbd3707ee77e, type: 3}
+    exlusiveScene: 2
+  - name: Revive
+    prefab: {fileID: 7924563020146970263, guid: 8330c0d8e9029ef4b9e30e31eee87229, type: 3}
+    exlusiveScene: 2
+  - name: Loose
+    prefab: {fileID: 6393736500243788426, guid: 259d1ae13eb91fc468a30e1fb2fdaa5c, type: 3}
+    exlusiveScene: 2
+  - name: Win
+    prefab: {fileID: 676970128922537600, guid: 39c6246782c834b4caa36bed5182bed0, type: 3}
+    exlusiveScene: 2
+  - name: Quit
+    prefab: {fileID: 7194462217818267340, guid: 2e41512eba4625946a381948d8e4ba6d, type: 3}
+    exlusiveScene: 2
+  - name: LivesShop
+    prefab: {fileID: 3748471043402156020, guid: 4b456253f665674418afa5127c863ad3, type: 3}
+    exlusiveScene: 0
+  - name: Settings
+    prefab: {fileID: 516704558841482, guid: 1480116bb1ee5ba419520d8fb6912e4f, type: 3}
+    exlusiveScene: 1
+  - name: StartLevel
+    prefab: {fileID: 7682633390322654446, guid: fbcbe175017c8854fbbabb797250a49c, type: 3}
+    exlusiveScene: 1
+  - name: BombBooster
+    prefab: {fileID: 6856710262164733823, guid: c011ab20f7825e64d815a0d2f3b6ee8b, type: 3}
+    exlusiveScene: 0
+  - name: BonbonBooster
+    prefab: {fileID: 6035084139752227169, guid: 0a0734e49ee4a6b46b142f8ae9a99247, type: 3}
+    exlusiveScene: 0
+  - name: CookieBooster
+    prefab: {fileID: 3260362297816695899, guid: 16bf09422818980408403f8f012802f8, type: 3}
+    exlusiveScene: 0
+  - name: HammerBooster
+    prefab: {fileID: 7150633035211821387, guid: ced85151be3767043be35ec6e10e7076, type: 3}
+    exlusiveScene: 0
+  - name: FlashBooster
+    prefab: {fileID: 361521209391652253, guid: c2a842347dad32248a43866053d4cb2e, type: 3}
+    exlusiveScene: 0
+  - name: RocketBooster
+    prefab: {fileID: 2215711749841661974, guid: 4fef9145beb4f2d4e81d85b9fc03f830, type: 3}
+    exlusiveScene: 0
+  - name: DiceBooster
+    prefab: {fileID: 7515772401420290625, guid: c762678e069fdf64fac7adab5834ffa3, type: 3}
+    exlusiveScene: 0
+  - name: MobileShop
+    prefab: {fileID: 1677341574620647569, guid: f37686d75a26a1a4083293daf6a83e35, type: 3}
+    exlusiveScene: 0
+  - name: LevelExitInfo
+    prefab: {fileID: 2913395596430325677, guid: 7c2510e49c5f09347a531573073bf03d, type: 3}
+    exlusiveScene: 2
+  - name: GoalIntro
+    prefab: {fileID: 4843814561277128128, guid: 2ddc49ca1ec4a984e87b685c3b29703d, type: 3}
+    exlusiveScene: 0
+  - name: Enjoy
+    prefab: {fileID: 7832787860456015349, guid: 8e3175fd0b6939047b636ea86932cb35, type: 3}
+    exlusiveScene: 0
+  - name: Feedback
+    prefab: {fileID: 7202872769548636147, guid: 2cd74e5e05149a348b6b655961f47f94, type: 3}
+    exlusiveScene: 0
+  - name: Calendar
+    prefab: {fileID: 1081616587223100838, guid: 877b46ef1fcbc8748831af1f33fb39da, type: 3}
+    exlusiveScene: 1
+  - name: StreakIncrease
+    prefab: {fileID: 8284143481525551212, guid: 691b12fc22863c145b222bd42d603b2b, type: 3}
+    exlusiveScene: 1
+  - name: StreakReset
+    prefab: {fileID: 3626021705662031908, guid: 55c881771b57dcf46bee711c021d1c47, type: 3}
+    exlusiveScene: 1
